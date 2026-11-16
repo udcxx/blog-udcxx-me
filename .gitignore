@@ -22,6 +22,9 @@ yarn-error.log*
 /secret-infos.js
 /secret-infos.json
 
+# Astro系
+.astro/
+
 # distディレクトリ
 /dist/
 dist
