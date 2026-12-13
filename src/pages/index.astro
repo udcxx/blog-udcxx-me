@@ -13,10 +13,13 @@ const sortedPosts = allPosts.sort(
 );
 
 // 新着記事
-const recentPosts = sortedPosts.slice(0, 6);
+const recentPosts = sortedPosts
+    .filter((post) => !post.data.tags?.includes('Diary'))
+    .slice(0, 6);
+
 
 // タグごとの記事
-const targetTags = ["IT", "Life", "Gadget", "Book", "MU"];
+const targetTags = ["Diary", "IT", "Life", "Gadget", "Book", "MU"];
 const tagPostsMap = {};
 
 targetTags.forEach((tag) => {
